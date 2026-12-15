@@ -66,6 +66,3 @@ print=(movie,year)
 books=input()
 stored=int(input())
 print=(books,stored)
-
-#10
-print
