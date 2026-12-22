@@ -64,5 +64,10 @@ print=(movie,year)
 
 #9
 books=input()
+storeds=int(input())
+print=(books,storeds)
+
+mobiles=input()
 stored=int(input())
-print=(books,stored)
+print(mobiles,stored)
+print(mobiles,stored)
